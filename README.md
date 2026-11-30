@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0739-daily-temperatures) |
+| [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/preetham-0000716/leetcode_solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/preetham-0000716/leetcode_solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0788-rotated-digits](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0788-rotated-digits) |
+| [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/preetham-0000716/leetcode_solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 ## Sorting
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0788-rotated-digits](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0788-rotated-digits) |
+| [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -145,4 +148,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0561-array-partition) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
