@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0509-fibonacci-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [0788-rotated-digits](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [0788-rotated-digits](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
 ## Hash Table
@@ -160,4 +162,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
