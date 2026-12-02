@@ -24,19 +24,19 @@ public:
             temp = temp->next;
             count++;
         }
-        
+
     if(n == count){
         ListNode* del = head;
         head = head->next;
         delete del;
         return head;
-}
+    }
     
 
         ListNode* temp2 = head;
 
-        int count2 = 0;
-        while(count2 < count-n-1){
+        int count2 = 1;
+        while(count2 < count-n){
             temp2 = temp2->next;
             count2++;
         }
@@ -49,12 +49,5 @@ public:
 
         return head;
 
-
-
-
-
-
-
-        
     }
 };
