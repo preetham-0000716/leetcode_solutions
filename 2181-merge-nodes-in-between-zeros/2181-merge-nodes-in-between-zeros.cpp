@@ -29,11 +29,10 @@ public:
             }
             sum = 0;
         }
-        else{
+            else{
+                sum += temp->val;
+            }
 
-            sum += temp->val;
-
-        }
         temp = temp->next;
         }
 
