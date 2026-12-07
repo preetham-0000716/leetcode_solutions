@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [0788-rotated-digits](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0877-stone-game) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/preetham-0000716/leetcode_solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/preetham-0000716/leetcode_solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/preetham-0000716/leetcode_solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/preetham-0000716/leetcode_solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/preetham-0000716/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/preetham-0000716/leetcode_solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1669-merge-in-between-linked-lists](https://github.com/preetham-0000716/leetcode_solutions/tree/master/1669-merge-in-between-linked-lists) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/preetham-0000716/leetcode_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/preetham-0000716/leetcode_solutions/tree/master/2181-merge-nodes-in-between-zeros) |
